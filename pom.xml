@@ -151,7 +151,7 @@
 							<resources>
 								<resource>
 									<directory>${project.build.outputDirectory}</directory>
-									<includes><include>plugin.json</include></includes>
+									<includes><include>plugin.json</include><include>icon.svg</include></includes>
 								</resource>
 							</resources>
 						</configuration>
